@@ -1,17 +1,31 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 *.pyo
-*.db
 .env
-venv/
+*.egg-info/
+dist/
 .venv/
+venv/
+
+# Database (never commit the real DB)
+backend/skillmapper.db
 
 # Node
-node_modules/
-build/
-.env.local
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
 
 # OS
 .DS_Store
 Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Coverage
+.coverage
+htmlcov/
